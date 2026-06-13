@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.json
+secrets.json
+*.sqlite3
+*.db
+sessions.json
+logs/
+media/
+.env
